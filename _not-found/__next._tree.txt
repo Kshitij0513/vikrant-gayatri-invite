@@ -1,0 +1,4 @@
+:HL["/vikrant-gayatri-invite/_next/static/chunks/26g2cvjftyxmp.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"1r0xPolwKTW-XAffQ0z_o","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
