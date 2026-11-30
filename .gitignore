@@ -1,0 +1,16 @@
+# Dependencies & Build Artifacts
+node_modules/
+.next/
+out/
+dist/
+
+# Environment & Debug Logs
+.env*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+next-env.d.ts
+
+# Local Raw Source Files
+*.jfif
